@@ -1,0 +1,177 @@
+@import url('https://fonts.googleapis.com/css2?family=Young+Serif&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --White: hsl(0, 0%, 100%);
+    --Stone-100: hsl(30, 54%, 90%);
+    --Stone-150: hsl(30, 18%, 87%);
+    --Stone-600: hsl(30, 10%, 34%);
+    --Stone-900: hsl(24, 5%, 18%);
+    --Brown-800: hsl(14, 45%, 36%);
+    --Rose-800: hsl(332, 51%, 32%);
+    --Rose-50: hsl(330, 100%, 98%);
+}
+
+body{
+    font-family: 'Outfit';
+    background-color: var(--Stone-100);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 150px 0;
+}
+
+main{
+    background-color: var(--White);
+    padding: 53px 53px 35px 53px;
+    border-radius: 30px;
+    width: 980px;
+    img{
+        border-radius: 15px;
+        width: 100%;
+    }
+    h1{
+        color: var(--Stone-900);
+        font-family: 'Young Serif';
+        font-size: 50px;
+        margin-top: 40px;
+    }
+    p{
+        color: var(--Stone-600);
+        font-size: 21px;
+        margin-top: 30px;
+    }
+    h2{
+        color: var(--Brown-800);
+        font-family: 'Young Serif';
+        font-size: 37px;
+        font-weight: 500;
+    }
+    li{
+        color: var(--Stone-600);
+        margin-left: 25px;
+        margin-top: 15px;
+        font-size: 21px;
+        span{
+            font-weight: 700;
+            margin-left: 28px;
+        }
+    }
+    li::marker{
+        color: var(--Brown-800);
+        font-size: 16px;
+    }
+    h3, th{
+        color: var(--Stone-600);
+    }
+    td{
+        color: var(--Brown-800);
+    }
+    .preparation{
+        margin: 40px 0;   
+        background-color: var(--Rose-50);
+        padding: 35px;
+        border-radius: 15px;
+        h2{
+            color: var(--Rose-800);
+            font-family: 'Outfit';
+            font-size: 26px;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+        li{
+            margin-left: 25px;
+            font-size: 20px;
+        }
+        li:nth-child(2), li:nth-child(3){
+            margin-top: 15px;
+        }
+        li::marker{
+            color: var(--Rose-800);
+        }
+    }
+    .ingredients{
+        padding-bottom: 50px;
+        margin-bottom: 35px;
+        border-bottom: 1px solid var(--Stone-150);
+    }
+    .intruction{
+        padding-bottom: 50px;
+        margin-bottom: 35px;
+        border-bottom: 1px solid var(--Stone-150);
+        li{
+            margin-left: 29px;
+        }
+        li::marker{
+            font-size: 20px;
+            font-weight: 700;
+        }
+    }
+    .nutrition{
+        h3{
+            font-size: 21px;
+            color: var(--Stone-600);
+            margin: 25px 0;
+            font-weight: 400;
+        }
+        .div_border{
+            border-bottom: 1.5px solid var(--Stone-150);
+        }
+        .div1{
+            h5{
+                margin-left: 330px;
+            }
+        }
+        .div2{
+            h5{
+                margin-left: 351px;
+            }
+        }
+        .div3{
+            h5{
+                margin-left: 340px;
+            }
+        }
+        .div4{
+            h5{
+                margin-left: 377px;
+            }
+        }
+        div{
+            display: flex;
+            align-items: center;
+            height: 60px;
+            h4{
+                font-size: 21px;
+                color: var(--Stone-600) ;
+                font-weight: 400;
+                margin-left: 40px;
+            }
+            h5{
+                color: var(--Brown-800);
+                font-size: 22px;
+                font-weight: 700;
+                margin-left: 50px;
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 375px){
+    main{
+        width: 100%;
+        border-radius: 0;
+        padding: 0;
+        img{
+            border-radius: 0;
+        }
+    }
+}
