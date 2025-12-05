@@ -165,7 +165,7 @@ main{
     }
 }
 
-@media screen and (max-width: 375px){
+@media screen and (max-width: 1000px){
     main{
         width: 100%;
         border-radius: 0;
@@ -173,5 +173,67 @@ main{
         img{
             border-radius: 0;
         }
+        h1{
+            font-size: 34px;
+        }
+        h2{
+            font-size: 27px;
+        }
+        p{
+            font-size: 16px;
+        }
+        li{
+            font-size: 17px;
+        }
+        .intruction{
+            li::marker{
+                font-size: 16px;
+            }
+        }
+        .preparation{
+            h2{
+                font-size: 19px;
+            }
+            li{
+                font-size: 18px;
+            }
+        }
+        .nutrition{
+            h3{
+                font-size: 17px;
+            }
+            .div1{
+                h5{
+                    margin-left: 70px;
+                }
+            }
+            .div2{
+                h5{
+                    margin-left: 86px;
+                }
+            }
+            .div3{
+                h5{
+                    margin-left: 77px;
+                }
+            }
+            .div4{
+                h5{
+                    margin-left: 107px;
+                }
+            }
+            div{
+                h4{
+                    font-size: 17px;
+                }
+                h5{
+                    font-size: 18px;
+                }
+            }
+        }
     }
+    .mobile{
+        padding: 20px 30px;
+    }
+
 }
